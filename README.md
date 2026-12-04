@@ -332,6 +332,7 @@ Recursos gerais que podem ser de muita utilidade durante sua jornada de estudo.
 | ⭐🇺🇸 [COTO JLPT Grammar and Vocab Mega List](https://docs.google.com/spreadsheets/d/1m6P8KXrzkgcp9Yxq6AH3uge7kA5yOudwzRN074Cuep0/edit "COTO JLPT Grammar and Vocab Mega List") | Planilhas com listas de kanjis e vocabulário requeridos em cada nivel do JLPT(*Japanese Language Proficiency Test*) |
 | 🇯🇵 [絵でわかる日本語](http://www.edewakaru.com "Entender Japonês por Imagens") | Possui vasto conteúdo para aprender japonês a partir de imagens |
 | ⭐🇺🇸 [Japanese Media Recommendations](https://docs.google.com/spreadsheets/d/1w42HEKEu2AzZg9K7PI0ma9ICmr2qYEKQ9IF4XxFSnQU "Japanese Media Recommendations") | Planilha com recomendação de conteúdos para fazer imersão |
+| 🇺🇸 [JLPT Read](https://jlptread.com/ "JLPT Read") | Leituras graduadas em japonês (JLPT N5–N1) com furigana opcional, áudio, tradução e ferramentas gratuitas de kana, ordem de traços de kanji e folhas de prática em PDF |
 | 🇺🇸 [Japanesepod101](https://www.japanesepod101.com) | Portal de estudo da língua japonesa |
 | ⭐🇺🇸 [Japanesetest4you](https://japanesetest4you.com "Japanesetest4you") | Website com questões de todos os níveis da prova JLPT(*Japanese Language Proficiency Test*) |
 | 🇧🇷 [Japonês de Anime](https://www.japonesdeanime.com.br/2016/10/particulas-japones-significados-exemplos-gramatica.html#particula-na) | Artigo sobre as partículas |
